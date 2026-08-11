@@ -1,4 +1,4 @@
-﻿/* ===================== BRUTALIST MINIMALIST =====================
+/* ===================== BRUTALIST MINIMALIST =====================
    Design principle: raw structure, high contrast, no decoration.
    - Zero border-radius, square everything
    - Monospace font, uppercase labels
@@ -280,19 +280,7 @@ h1 {
 .status.closed { border-color: var(--close-border); color: var(--close-text); }
 .status.break  { border-color: var(--break-border); color: var(--break-text); }
 
-.dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 0;
-  background: currentColor;
-  animation: blink 1s step-start infinite;
-}
 
-/* Brutalist blink — hard cut, no fade */
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50%       { opacity: 0; }
-}
 
 /* ===================== HOURS & COUNTDOWN ===================== */
 .hours {

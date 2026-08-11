@@ -197,7 +197,7 @@ function buildCards() {
         '<div class="analog-clock">' + buildClockSVG(mkt.id) + '</div>' +
         '<div class="date"     id="date-'   + mkt.id + '">-</div>' +
         '<div class="status"   id="status-' + mkt.id + '">' +
-          '<span class="dot"></span> <span class="status-text">-</span>' +
+          '<span class="status-text">-</span>' +
         '</div>' +
         '<div class="hours">' + hoursHtml + '</div>' +
         '<div class="countdown" id="cd-' + mkt.id + '"></div>' +
@@ -240,11 +240,17 @@ function update() {
 // ===================== THEME TOGGLE =====================
 $('#themeToggle').on('click', function() {
   var $html = $('html');
-  $html.attr('data-theme', $html.attr('data-theme') === 'dark' ? 'light' : 'dark');
+  var next = $html.attr('data-theme') === 'dark' ? 'light' : 'dark';
+  $html.attr('data-theme', next);
+  localStorage.setItem('jambursa-theme', next);
 });
 
 // ===================== INIT =====================
 $(document).ready(function() {
+  // Terapkan tema dari localStorage (default: light)
+  var savedTheme = localStorage.getItem('jambursa-theme') || 'light';
+  $('html').attr('data-theme', savedTheme);
+
   buildCards();
   update();
   setInterval(update, 1000);
