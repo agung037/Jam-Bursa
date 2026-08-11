@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jam Bursa Dunia</title>
+  <meta name="description" content="Pantau jam bursa saham dunia secara real-time: IDX, NYSE, LSE, TSE, SSE, FSE, HKEX, ASX dengan status buka/tutup dan countdown.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-top">
+      <h1>JAM BURSA DUNIA</h1>
+      <button class="theme-toggle" id="themeToggle" title="Ganti tema" aria-label="Toggle tema">
+        <span class="theme-icon moon">🌙</span>
+        <span class="theme-icon sun">☀️</span>
+      </button>
+    </div>
+    <p class="subtitle">real-time &nbsp;/&nbsp; 8 bursa &nbsp;/&nbsp; update tiap detik</p>
+  </div>
+
+  <div class="clocks" id="clocksContainer"></div>
+
+  <footer>
+    Jam menggunakan zona waktu lokal masing-masing bursa &nbsp;•&nbsp; Tidak memperhitungkan hari libur nasional
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
